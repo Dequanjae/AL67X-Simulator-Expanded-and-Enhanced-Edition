@@ -1,0 +1,265 @@
+{
+  "_readme": "Card upgrades spend Blobs. Additive effects scale linearly; multiplicative effects apply once per level. Each card lists eligible tracks.",
+  "upgrade_types": {
+    "damage": {
+      "name": "Damage",
+      "per_level": {
+        "type": "damage_mult_add",
+        "value": 0.05
+      },
+      "cost_base": 25,
+      "cost_growth": 1.25,
+      "currency": "blobs"
+    },
+    "goon_range": {
+      "name": "Range",
+      "per_level": {
+        "type": "goon_range_add",
+        "value": 0.4
+      },
+      "cost_base": 20,
+      "cost_growth": 1.22,
+      "currency": "blobs"
+    },
+    "delay": {
+      "name": "Delay",
+      "per_level": {
+        "type": "goon_delay_add",
+        "value": -0.1
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "range": {
+      "name": "Range",
+      "per_level": {
+        "type": "range_add",
+        "value": 0.4
+      },
+      "cost_base": 20,
+      "cost_growth": 1.22,
+      "currency": "blobs"
+    },
+    "projectiles": {
+      "name": "Projectiles",
+      "per_level": {
+        "type": "projectile_add",
+        "value": 1
+      },
+      "cost_base": 300,
+      "cost_growth": 2.4,
+      "currency": "blobs"
+    },
+    "orbital_scale": {
+      "name": "Scale",
+      "per_level": {
+        "type": "orbital_scale_add",
+        "value": 0.08
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "speed": {
+      "name": "Speed",
+      "per_level": {
+        "type": "orbital_speed_mult_add",
+        "value": 0.1
+      },
+      "cost_base": 40,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "knock_back": {
+      "name": "Knock Back",
+      "per_level": {
+        "type": "orbital_knockback_add",
+        "value": 2.0
+      },
+      "cost_base": 45,
+      "cost_growth": 1.4,
+      "currency": "blobs"
+    },
+    "count": {
+      "name": "Count",
+      "per_level": {
+        "type": "orbital_add",
+        "value": 1
+      },
+      "cost_base": 70,
+      "cost_growth": 1.6,
+      "currency": "blobs"
+    },
+    "orbital_damage": {
+      "name": "Damage",
+      "per_level": {
+        "type": "orbital_damage_mult_add",
+        "value": 0.1
+      },
+      "cost_base": 35,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "scale": {
+      "name": "Projectile Size",
+      "per_level": {
+        "type": "projectile_scale_add",
+        "value": 0.06
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "bounces": {
+      "name": "Bounces",
+      "per_level": {
+        "type": "projectile_bounce_add",
+        "value": 1
+      },
+      "cost_base": 60,
+      "cost_growth": 1.6,
+      "currency": "blobs"
+    },
+    "fire_rate": {
+      "name": "Fire Rate",
+      "per_level": {
+        "type": "fire_rate_mult",
+        "value": 1.05
+      },
+      "cost_base": 45,
+      "cost_growth": 1.45,
+      "currency": "blobs"
+    },
+    "hearts": {
+      "name": "Max Hearts",
+      "per_level": {
+        "type": "heart_add",
+        "value": 1
+      },
+      "cost_base": 90,
+      "cost_growth": 1.8,
+      "currency": "blobs"
+    },
+    "shields": {
+      "name": "Starting Shields",
+      "per_level": {
+        "type": "shield_add",
+        "value": 1
+      },
+      "cost_base": 70,
+      "cost_growth": 1.65,
+      "currency": "blobs"
+    },
+    "shawarma_xp": {
+      "name": "Shawarma XP",
+      "per_level": {
+        "type": "shawarma_xp_mult",
+        "value": 1.08
+      },
+      "cost_base": 55,
+      "cost_growth": 1.5,
+      "currency": "blobs"
+    },
+    "buritto_projectiles": {
+      "name": "Projectiles",
+      "per_level": {
+        "type": "buritto_blast_add",
+        "value": 1
+      },
+      "cost_base": 300,
+      "cost_growth": 2.4,
+      "currency": "blobs"
+    },
+    "buritto_delay": {
+      "name": "Delay",
+      "per_level": {
+        "type": "buritto_delay_add",
+        "value": -0.1
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "swag_duration": {
+      "name": "Duration",
+      "per_level": {
+        "type": "swag_duration_add",
+        "value": 1.5
+      },
+      "cost_base": 35,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "swag_width": {
+      "name": "Width / Scale",
+      "per_level": {
+        "type": "swag_width_add",
+        "value": 0.15
+      },
+      "cost_base": 30,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "swag_dps": {
+      "name": "Damage per Second",
+      "per_level": {
+        "type": "swag_dps_add",
+        "value": 2.0
+      },
+      "cost_base": 40,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "swag_slow_effect": {
+      "name": "Slow Effect",
+      "per_level": {
+        "type": "swag_slow_add",
+        "value": 0.05
+      },
+      "cost_base": 35,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "swag_cooldown": {
+      "name": "Cooldown / Frequency",
+      "per_level": {
+        "type": "swag_frequency_add",
+        "value": -0.05
+      },
+      "cost_base": 45,
+      "cost_growth": 1.35,
+      "currency": "blobs"
+    },
+    "blob_spit_proc": {
+      "name": "Proc Chance",
+      "per_level": {
+        "type": "blob_spit_chance_add",
+        "value": 0.05
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "blob_spit_speed": {
+      "name": "Projectile Speed",
+      "per_level": {
+        "type": "blob_spit_speed_add",
+        "value": 2.0
+      },
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "blob_spit_range": {
+      "name": "Range",
+      "per_level": {
+        "type": "blob_spit_range_add",
+        "value": 0.75
+      },
+      "cost_base": 25,
+      "cost_growth": 1.25,
+      "currency": "blobs"
+    }
+  }
+}

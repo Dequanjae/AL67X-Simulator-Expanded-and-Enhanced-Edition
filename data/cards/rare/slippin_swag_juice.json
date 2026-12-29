@@ -1,0 +1,19 @@
+{
+  "id": "slippin_swag_juice",
+  "name": "Slippin Swag Juice",
+  "description": "Leave damaging, slowing goo as you move. Projectile size widens the trail. Damage cards power it up; Slick Treads lets you sprint over it.",
+  "base": false,
+  "weight": 0.55,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "swag_trail_add",
+    "value": 1
+  },
+  "upgrades": [
+    "duration",
+    "width",
+    "dps",
+    "slow_effect",
+    "cooldown"
+  ]
+}

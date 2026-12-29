@@ -1,0 +1,21 @@
+Arena Hero Cards - Licence
+Copyright (c) 2026 https://nibstudio.itch.io/
+
+This asset pack is free.
+
+YOU MAY
+- Use the assets in any number of personal and commercial projects: games, apps, websites, videos,
+  prototypes and game jam entries.
+- Change them: recolour, resize, crop, edit and combine them with other art.
+- Ship them inside your finished project.
+
+YOU MAY NOT
+- Sell, resell or redistribute the assets themselves, on their own or as part of another asset pack,
+  UI kit, icon set or template, whether changed or unchanged, paid or free.
+  (Sharing the pack's itch.io link is always welcome.)
+
+CREDIT
+Credit is appreciated but not required. If you would like to credit, you can write:
+    "Arena Hero Cards by https://nibstudio.itch.io/"
+
+The assets are provided "as is", without warranty of any kind.

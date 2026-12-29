@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+	<title>rarity_blank</title>
+	<g id="card">
+		<g id="rarity_cut">
+			<path id="rarity_cut.fill" d="M184,34 C184,20.8 192.8,12 206,12 L294,12 C307.2,12 316,20.8 316,34 L316,34 C316,47.2 307.2,56 294,56 L206,56 C192.8,56 184,47.2 184,34 Z" fill="#24242a"/>
+		</g>
+		<g id="rarity_pill">
+			<path id="rarity_pill.fill" d="M191,34 C191,25 197,19 206,19 L294,19 C303,19 309,25 309,34 L309,34 C309,43 303,49 294,49 L206,49 C197,49 191,43 191,34 Z" fill="#131316"/>
+		</g>
+	</g>
+</svg>

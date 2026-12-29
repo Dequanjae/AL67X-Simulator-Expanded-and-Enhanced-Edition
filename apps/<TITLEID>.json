@@ -1,0 +1,13 @@
+{
+  "titleid": "ALEX90210",
+  "name": "AL67X Simulator expanded and enhanced edition",
+  "kind": "game",
+  "category": "homebrew-games",
+  "description": "Stop the Time Gooners, to save the Allans.",
+  "license": "GPL-3.0",
+  "author": "Dequanjae",
+  "version": "01.000.000",
+  "source_repo": "https://github.com/example/example-app",
+  "artifact_url": "https://github.com/example/example-app/releases/download/01.000.000/PPSA01234.zip",
+  "sha256": "<64 lowercase hex characters>",
+  "icon_url": "https://raw.githubusercontent.com/example/example-app/01.000.000/sce_sys/icon0.png"

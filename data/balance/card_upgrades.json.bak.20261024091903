@@ -1,0 +1,68 @@
+{
+  "_readme": "Card upgrades spend Blobs. Additive effects scale linearly; multiplicative effects apply once per level. Each card lists eligible tracks.",
+  "upgrade_types": {
+    "damage": {
+      "name": "Damage",
+      "per_level": {"type": "damage_mult_add", "value": 0.05},
+      "cost_base": 25,
+      "cost_growth": 1.25,
+      "currency": "blobs"
+    },
+    "range": {
+      "name": "Range",
+      "per_level": {"type": "range_add", "value": 0.4},
+      "cost_base": 20,
+      "cost_growth": 1.22,
+      "currency": "blobs"
+    },
+    "projectiles": {
+      "name": "Projectiles",
+      "per_level": {"type": "projectile_add", "value": 1},
+      "cost_base": 300,
+      "cost_growth": 2.4,
+      "currency": "blobs"
+    },
+    "scale": {
+      "name": "Projectile Size",
+      "per_level": {"type": "projectile_scale_add", "value": 0.06},
+      "cost_base": 30,
+      "cost_growth": 1.3,
+      "currency": "blobs"
+    },
+    "bounces": {
+      "name": "Bounces",
+      "per_level": {"type": "projectile_bounce_add", "value": 1},
+      "cost_base": 60,
+      "cost_growth": 1.6,
+      "currency": "blobs"
+    },
+    "fire_rate": {
+      "name": "Fire Rate",
+      "per_level": {"type": "fire_rate_mult", "value": 1.05},
+      "cost_base": 45,
+      "cost_growth": 1.45,
+      "currency": "blobs"
+    },
+    "hearts": {
+      "name": "Max Hearts",
+      "per_level": {"type": "heart_add", "value": 1},
+      "cost_base": 90,
+      "cost_growth": 1.8,
+      "currency": "blobs"
+    },
+    "shields": {
+      "name": "Starting Shields",
+      "per_level": {"type": "shield_add", "value": 1},
+      "cost_base": 70,
+      "cost_growth": 1.65,
+      "currency": "blobs"
+    },
+    "shawarma_xp": {
+      "name": "Shawarma XP",
+      "per_level": {"type": "shawarma_xp_mult", "value": 1.08},
+      "cost_base": 55,
+      "cost_growth": 1.5,
+      "currency": "blobs"
+    }
+  }
+}

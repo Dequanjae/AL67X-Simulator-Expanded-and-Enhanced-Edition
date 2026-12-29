@@ -1,0 +1,17 @@
+{
+  "agent_radius": 0.7,
+  "boss_radius": 0.55,
+  "clearance_skin": 0.04,
+  "repath_seconds": 0.4,
+  "target_repath_distance": 0.75,
+  "requests_per_frame": 8,
+  "waypoint_radius": 0.06,
+  "separation_radius": 0.95,
+  "separation_strength": 0.65,
+  "separation_neighbors": 12,
+  "ranged_distance_ratio": 0.75,
+  "ranged_tolerance": 0.12,
+  "ranged_samples": 12,
+  "recovery_distance": 1.0,
+  "mesh_build_timeout": 10.0
+}

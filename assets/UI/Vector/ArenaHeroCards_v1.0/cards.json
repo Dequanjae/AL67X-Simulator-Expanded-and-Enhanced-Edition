@@ -1,0 +1,66 @@
+{
+ "card_size_px": {
+  "500x700": [
+   500,
+   700
+  ],
+  "1000x1400": [
+   1000,
+   1400
+  ]
+ },
+ "colors": [
+  "magenta",
+  "cyan",
+  "yellow",
+  "red",
+  "green",
+  "purple",
+  "orange",
+  "white"
+ ],
+ "rarities": [
+  "COMMON",
+  "RARE",
+  "EPIC",
+  "MEGA"
+ ],
+ "classes": [
+  "attacker",
+  "allrounder",
+  "defender",
+  "speedster",
+  "supplier",
+  "healer"
+ ],
+ "layout_500x700": {
+  "art_panel": [
+   26,
+   26,
+   474,
+   542
+  ],
+  "rarity_center": [
+   250,
+   34
+  ],
+  "name_baseline": [
+   250,
+   531
+  ],
+  "stat_label_baseline_y": 606,
+  "stat_value_baseline_y": 640,
+  "example_stat_centers_x": {
+   "4stat": [
+    92.5,
+    197.5,
+    302.5,
+    407.5
+   ],
+   "2stat": [
+    145,
+    355
+   ]
+  }
+ }
+}

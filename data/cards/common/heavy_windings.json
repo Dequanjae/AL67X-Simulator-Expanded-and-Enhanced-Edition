@@ -1,0 +1,17 @@
+{
+  "id": "heavy_windings",
+  "name": "Heavy Windings",
+  "description": "25% larger shots and trails, but 10% slower movement.",
+  "weight": 0.8,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "projectile_scale_mult",
+    "value": 1.25
+  },
+  "additional_effects": [
+    {
+      "type": "speed_mult",
+      "value": 0.9
+    }
+  ]
+}

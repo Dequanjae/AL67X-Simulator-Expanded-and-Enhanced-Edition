@@ -1,0 +1,9 @@
+{
+  "id": "freeze",
+  "popup": "FREEZE SHOTS · SLOW BOSS SHOTS FOR 4 SEC",
+  "image": "powerups://freeze/Frosty.webp",
+  "audio": "powerups://freeze/Allan-Junior-Frosty.ogg",
+  "weight": 13,
+  "type": "freeze",
+  "duration_sec": 4
+}

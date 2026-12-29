@@ -1,0 +1,26 @@
+{
+  "id": "deadstop_rounds",
+  "name": "Deadstop Rounds",
+  "description": "Primary projectile hits have a 15% chance to stun for 1.5 seconds. Critical hits always stun.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "projectile_stun_chance_add",
+    "value": 0.15
+  },
+  "additional_effects": [
+    {
+      "type": "projectile_stun_duration_add",
+      "value": 1.5
+    },
+    {
+      "type": "projectile_crit_chance_add",
+      "value": 0.05
+    },
+    {
+      "type": "projectile_crit_damage_mult",
+      "value": 2.0
+    }
+  ]
+}

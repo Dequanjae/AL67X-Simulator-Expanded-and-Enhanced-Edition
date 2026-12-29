@@ -1,0 +1,15 @@
+{
+  "id": "buritto_blast",
+  "name": "Buritto Blast",
+  "description": "Periodically unloads a ring of bullets in every direction.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [
+    "buritto_projectiles",
+    "buritto_delay"
+  ],
+  "effect": {
+    "type": "buritto_blast_add",
+    "value": 5
+  }
+}

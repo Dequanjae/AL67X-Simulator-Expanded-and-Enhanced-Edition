@@ -1,0 +1,10 @@
+{
+  "id": "arc_coil",
+  "name": "Arc Coil",
+  "description": "Zap up to three enemies every 2.6 seconds. Pierce adds jumps, larger projectiles let arcs jump farther, and moving damage boosts the zap.",
+  "base": true,
+  "weight": 0.7,
+  "icon": "UI/Cards/arc-coil.webp",
+  "upgrades": ["range", "damage"],
+  "effect": {"type": "arc_coil_enable", "value": 1}
+}

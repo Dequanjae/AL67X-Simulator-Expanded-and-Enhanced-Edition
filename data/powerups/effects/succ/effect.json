@@ -1,0 +1,9 @@
+{
+  "id": "succ",
+  "popup": "PICKUP VACUUM · PULL SHAWARMA FOR 10 SEC",
+  "image": "powerups://succ/Geek-Bar.webp",
+  "audio": "powerups://succ/Allan-Succ.ogg",
+  "weight": 16,
+  "type": "succ",
+  "duration_sec": 10
+}

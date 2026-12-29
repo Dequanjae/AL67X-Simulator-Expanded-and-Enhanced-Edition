@@ -1,0 +1,19 @@
+{
+  "id": "uncommon_bearing_barrier",
+  "name": "Bearing Barrier",
+  "description": "An orbital ball bearing that circles Allan endlessly, dealing damage on contact.",
+  "base": false,
+  "weight": 6,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [
+    "Damage",
+    "Scale",
+    "Speed",
+    "Knock Back",
+    "Count"
+  ],
+  "effect": {
+    "type": "orbital_add",
+    "value": 1
+  }
+}

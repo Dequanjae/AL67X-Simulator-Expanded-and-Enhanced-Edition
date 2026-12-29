@@ -1,0 +1,12 @@
+{
+  "id": "extra_projectile",
+  "name": "Extra Projectile",
+  "description": "Fires +1 player projectile with each attack.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "projectile_add",
+    "value": 1
+  }
+}

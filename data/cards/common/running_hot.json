@@ -1,0 +1,12 @@
+{
+  "id": "running_hot",
+  "name": "Running Hot",
+  "description": "While moving, deal 25% more damage. Move-speed bonuses amplify this. Standing or pushing into a wall gives no bonus.",
+  "weight": 0.8,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "running_damage_add",
+    "value": 0.25
+  },
+  "additional_effects": []
+}

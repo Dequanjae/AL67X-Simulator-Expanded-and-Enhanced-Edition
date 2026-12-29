@@ -1,0 +1,10 @@
+{
+  "id": "flywheel_mine",
+  "name": "Flywheel Mine",
+  "description": "Drop proximity mines as you move. They arm after a short delay and blast nearby enemies. Projectile size widens the blast.",
+  "base": true,
+  "weight": 0.8,
+  "icon": "UI/Cards/flywheel-mine.webp",
+  "upgrades": ["scale", "damage"],
+  "effect": {"type": "flywheel_mine_enable", "value": 1}
+}

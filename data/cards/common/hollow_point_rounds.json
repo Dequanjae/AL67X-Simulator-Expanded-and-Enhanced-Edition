@@ -1,0 +1,12 @@
+{
+  "id": "hollow_point_rounds",
+  "name": "Hollow-Point Rounds",
+  "description": "Increases player projectile base damage by 15%.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "projectile_damage_mult",
+    "value": 1.15
+  }
+}

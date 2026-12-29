@@ -1,0 +1,11 @@
+{
+  "id": "bank_shot",
+  "name": "Bank Shot",
+  "description": "Rounds rebound off walls and solid props twice, but deal 15% less projectile damage. Stacks with Ricochet Rounds.",
+  "base": true,
+  "weight": 0.75,
+  "icon": "UI/Cards/bank-shot.webp",
+  "upgrades": ["bounces"],
+  "effect": {"type": "projectile_bounce_add", "value": 2},
+  "additional_effects": [{"type": "projectile_damage_mult", "value": 0.85}]
+}

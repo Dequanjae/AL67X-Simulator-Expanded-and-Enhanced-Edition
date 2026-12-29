@@ -1,0 +1,11 @@
+{
+  "_readme": "Run-scoped daily objective pool; completion rewards banked Blobs.",
+  "objectives": [
+    {"id":"gather_12", "kind":"collect_blobs", "title":"GATHER BLOBS", "target":12, "reward_blobs":20},
+    {"id":"gather_18", "kind":"collect_blobs", "title":"GATHER BLOBS", "target":18, "reward_blobs":30},
+    {"id":"gather_24", "kind":"collect_blobs", "title":"GATHER BLOBS", "target":24, "reward_blobs":40},
+    {"id":"clear_15", "kind":"kill_enemies", "title":"CLEAR THE FLOOR", "target":15, "reward_blobs":25},
+    {"id":"clear_25", "kind":"kill_enemies", "title":"CLEAR THE FLOOR", "target":25, "reward_blobs":40},
+    {"id":"clear_35", "kind":"kill_enemies", "title":"CLEAR THE FLOOR", "target":35, "reward_blobs":55}
+  ]
+}

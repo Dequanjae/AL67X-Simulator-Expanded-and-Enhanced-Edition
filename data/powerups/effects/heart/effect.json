@@ -1,0 +1,9 @@
+{
+  "id": "heart",
+  "popup": "+1 HEART · RESTORE HEALTH",
+  "image": "powerups://heart/manwich.webp",
+  "audio": "powerups://heart/Allan Manwitch.ogg",
+  "weight": 18,
+  "type": "heart_restore",
+  "value": 1
+}

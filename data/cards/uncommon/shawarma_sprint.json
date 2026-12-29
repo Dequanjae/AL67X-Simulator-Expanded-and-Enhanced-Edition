@@ -1,0 +1,12 @@
+{
+  "id": "shawarma_sprint",
+  "name": "Shawarma Sprint",
+  "description": "Picking up a Shawarma increases Allan's movement speed by 25% for 3 seconds.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "shawarma_pickup_speed_mult",
+    "value": 1.25
+  }
+}

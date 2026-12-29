@@ -1,0 +1,20 @@
+# Generated Rust build output
+/target
+
+# Local runtime saves and backups (not source)
+/save_data/
+/backups/
+
+# Generated logs and diagnostics
+docs/*.jsonl
+docs/*.log
+docs/phase1-render/
+
+# Local agent tooling cache
+.fablize/
+
+# Accidental root command-text file
+*cargo run.txt
+
+# Oversized master atlas (>100 MiB, not referenced by the build; game uses UI_Autmn_g35.png)
+assets/UI/Vector/UI_Autumn_By_VerzatileDev/UI_Autumn_By_VerzatileDev.png

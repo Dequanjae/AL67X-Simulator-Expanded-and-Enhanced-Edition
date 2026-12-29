@@ -1,0 +1,12 @@
+{
+  "id": "induction_burst",
+  "name": "Induction Burst",
+  "description": "Every 4 seconds, fires an eight-way shock burst. Burst size, damage, pierce and wall bounces inherit your cards.",
+  "weight": 0.8,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "induction_enable",
+    "value": 1
+  },
+  "additional_effects": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "speed",
+  "popup": "SPEED BOOST · MOVE 30% FASTER FOR 8 SEC",
+  "image": "powerups://speed/Coffee.webp",
+  "audio": "powerups://speed/Allan-Starbee.ogg",
+  "weight": 14,
+  "type": "speed_boost",
+  "multiplier": 1.3,
+  "duration_sec": 8
+}

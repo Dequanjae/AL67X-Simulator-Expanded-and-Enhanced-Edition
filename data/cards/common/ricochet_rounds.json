@@ -1,0 +1,15 @@
+{
+  "id": "ricochet_rounds",
+  "name": "Ricochet Rounds",
+  "description": "Shots bounce off walls and workshop props once. Works with Induction Burst and split shots.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [
+    "bounces"
+  ],
+  "effect": {
+    "type": "projectile_bounce_add",
+    "value": 1
+  },
+  "base": true
+}

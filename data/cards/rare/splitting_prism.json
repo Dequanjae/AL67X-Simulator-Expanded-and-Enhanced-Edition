@@ -1,0 +1,12 @@
+{
+  "id": "splitting_prism",
+  "name": "Splitting Prism",
+  "description": "Player projectiles split on impact into two smaller, faster bullets that fan outward.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "projectile_split_add",
+    "value": 2
+  }
+}

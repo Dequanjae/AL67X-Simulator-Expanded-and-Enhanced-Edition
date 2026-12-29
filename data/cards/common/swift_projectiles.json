@@ -1,0 +1,18 @@
+{
+  "id": "swift_projectiles",
+  "name": "Swift Projectiles",
+  "description": "Increases player projectile movement speed by 25% and maximum travel distance by 20%.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "projectile_speed_mult",
+    "value": 1.25
+  },
+  "additional_effects": [
+    {
+      "type": "projectile_range_mult",
+      "value": 1.2
+    }
+  ]
+}

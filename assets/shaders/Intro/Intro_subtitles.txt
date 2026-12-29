@@ -1,0 +1,108 @@
+AL67X INTRO — WHISPER TRANSCRIPT + SUBTITLE TIMECODES
+
+Source: transcribe.m4a (whisper.cpp small.en). Times are from voiceover start; playback uses Intro-Full.wav (134.159 s).
+
+Revise/split caption blocks here if needed. Runtime cues are in intro_timeline.json.
+
+[00:00.000 --> 00:04.790] There was a shop, a shop like any other, and in it, a
+
+[00:04.790 --> 00:07.940] perfectly normal day for Allan.
+
+[00:07.940 --> 00:12.890] He sat at his bench, winding a motor, humming as he worked,
+
+[00:12.890 --> 00:14.560] when one copper winding did
+
+[00:14.560 --> 00:16.940] not look right.
+
+[00:16.940 --> 00:21.220] Something was wrong, something deep inside the copper.
+
+[00:21.220 --> 00:24.940] So he pulled it, and the world tore open!
+
+[00:24.940 --> 00:28.690] The winding split the multiverse itself, and the shops of
+
+[00:28.690 --> 00:30.520] every universe came crashing
+
+[00:30.520 --> 00:33.660] together in a storm of light and sparks.
+
+[00:33.660 --> 00:37.790] Allans from every reality tumbled through the rift and into
+
+[00:37.790 --> 00:38.720] his shop.
+
+[00:38.720 --> 00:44.200] But the Allans were not the only ones who came through.
+
+[00:44.200 --> 00:47.140] From the rift came the Time Gooners!
+
+[00:47.140 --> 00:51.870] The Yes King, Lord of the Time Gooners, whose word is law
+
+[00:51.870 --> 00:54.380] and whose answer is always yes!
+
+[00:54.380 --> 00:58.310] Dreamy, Gooner of the Fast Hour, who has the speed of a
+
+[00:58.310 --> 01:00.540] bull and plays the music of the
+
+[01:00.540 --> 01:01.540] gods!
+
+[01:01.540 --> 01:05.550] The Tangled Duo, two souls trapped in forever torment,
+
+[01:05.550 --> 01:08.140] bound together for all eternity and
+
+[01:08.140 --> 01:10.300] never to be set free!
+
+[01:10.300 --> 01:15.030] And the Big One, Gooner of the Final Second, an immovable
+
+[01:15.030 --> 01:17.580] wall that no one has ever passed!
+
+[01:17.580 --> 01:21.320] They saw the open rift in the winding, they saw the Allans,
+
+[01:21.320 --> 01:23.060] and they wanted the Allans'
+
+[01:23.060 --> 01:25.780] epic power of manliness!
+
+[01:25.780 --> 01:29.660] And when the Allans least expected it, the Time Gooners
+
+[01:29.660 --> 01:30.500] struck!
+
+[01:30.500 --> 01:33.260] The Allans never stood a chance.
+
+[01:33.260 --> 01:37.000] In an instant, every Allan was stripped of his strength and
+
+[01:37.000 --> 01:38.940] reduced to nothing but a floating
+
+[01:38.940 --> 01:43.890] sentient head, trapped, helpless, and crying out into the
+
+[01:43.890 --> 01:44.540] dark.
+
+[01:44.540 --> 01:46.540] But one Allan remained.
+
+[01:46.540 --> 01:47.540] "Allan!
+
+[01:47.540 --> 01:49.220] The last Allan!"
+
+[01:49.220 --> 01:51.700] He gazed into the burning rift.
+
+[01:51.700 --> 01:55.450] There was no time to wait, and no one left to save his
+
+[01:55.450 --> 01:56.700] brothers but him.
+
+[01:56.700 --> 02:00.710] So he dove into the winding portal, back to the workshop of
+
+[02:00.710 --> 02:02.420] his original universe, to
+
+[02:02.420 --> 02:08.120] stop the Time Gooners, to save the Allans, and to put an end
+
+[02:08.120 --> 02:09.540] to the war!
+
+[02:09.540 --> 02:13.980] AL67X Simulator, expanded and enhanced edition.
+
+VISUAL EVENTS (same audio clock):
+[0.000 --> 33.660] allan_main
+[7.940 --> 21.220] motor
+[33.660 --> 104.540] allan_swarm
+[45.830 --> 54.430] gooner_focus #0
+[54.430 --> 61.590] gooner_focus #1
+[61.590 --> 70.350] gooner_focus #2
+[70.350 --> 88.480] gooner_focus #3
+[88.480 --> 93.260] gooner_group
+[104.540 --> 116.700] allan_last
+[116.700 --> 129.540] allan_dive
+[129.540 --> 134.159] title_card

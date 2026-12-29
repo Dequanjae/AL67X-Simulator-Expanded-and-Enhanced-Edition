@@ -1,0 +1,12 @@
+{
+  "id": "quick_service",
+  "name": "Quick Service",
+  "description": "Shawarmas respawn 25% faster.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "shawarma_spawn_rate_mult",
+    "value": 1.25
+  }
+}

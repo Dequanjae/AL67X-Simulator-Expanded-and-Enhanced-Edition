@@ -1,0 +1,9 @@
+{
+  "id": "goon",
+  "popup": "GOON NOVA · FIRE 28 PROJECTILES",
+  "image": "powerups://goon/GTA6.webp",
+  "audio": "powerups://goon/Allan-Goon.ogg",
+  "weight": 13,
+  "type": "goon_nova",
+  "count": 28
+}

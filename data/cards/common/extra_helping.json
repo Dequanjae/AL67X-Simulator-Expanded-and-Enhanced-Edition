@@ -1,0 +1,18 @@
+{
+  "id": "extra_helping",
+  "name": "Extra Helping",
+  "description": "A double order of shawarma gives Allan a little extra pep in his step.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "speed_mult",
+    "value": 1.1
+  },
+  "additional_effects": [
+    {
+      "type": "shawarma_pickup_range_mult",
+      "value": 1.3
+    }
+  ]
+}

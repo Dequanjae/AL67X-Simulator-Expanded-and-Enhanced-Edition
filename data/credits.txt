@@ -1,0 +1,234 @@
+AL67X SIMULATOR
+A dustdevilog Production
+EXECUTIVE LEADERSHIP
+
+Creative Director: Dale Honny
+Game Director: Howie Dylan
+Executive Producer: Morrie Howie
+Studio Head: Dale Dongus
+Chief Operating Officer: Dickquan Gay
+Head of Production: Dylan Dale
+Senior Producer: Dale Howard
+Associate Producer: Dale Morris
+Production Coordinator: Dalehan Donglestein
+Production Assistant: Honny Dalehan
+
+DESIGN
+
+Lead Game Designer: Howie Donglestein
+Systems Designer: Dylan Howie
+Combat Designer: Dalehan Dale
+Level Designer: Dale Dale
+Economy Designer: Daniel Dale
+Progression Designer: Dylan Hoard
+Boss Encounter Designer: Dalet Morrie
+Card and Loadout Designer: Dale Honny
+Balance Designer: Howie Dylan
+UX Designer: Morrie Howie
+UI Designer: Dale Dongus
+Narrative Designer: Dickquan Gay
+Tutorial Designer: Dale Howard
+
+PROGRAMMING
+
+Lead Programmer: Dale Morris
+Engine Programmer: Dalehan Donglestein
+Gameplay Programmer: Honny Dalehan
+AI Programmer: Howie Donglestein
+Enemy Pathfinding Programmer: Dylan Howie
+Physics Programmer: Dalehan Dale
+Camera Programmer: Dale Dale
+Input Programmer: Daniel Dale
+Controller Support Programmer: Dylan Hoard
+UI Programmer: Dalet Morrie
+Save System Programmer: Dale Honny
+Procedural Generation Programmer: Howie Dylan
+Tools Programmer: Morrie Howie
+Build Engineer: Dale Dongus
+Network Programmer for the Network Features That Do Not Exist: Dickquan Gay
+Rust Compiler Whisperer: Dylan Dale
+Vulkan Validation Error Specialist: Dale Howard
+
+ART
+
+Art Director: Dale Morris
+Lead Artist: Dalehan Donglestein
+Character Artist: Honny Dalehan
+Allan Likeness Supervisor: Howie Donglestein
+Environment Artist: Dylan Howie
+Prop Artist: Dalehan Dale
+Texture Artist: Dale Dale
+Sprite Animator: Daniel Dale
+Icon Artist: Dylan Hoard
+VFX Artist: Dalet Morrie
+Particle Systems Artist: Dale Honny
+Lighting Artist: Howie Dylan
+Concept Artist: Morrie Howie
+Loot Box Artist: Dale Dongus
+Neon Sign Artist: Dickquan Gay
+Floating Head Artist: Dylan Dale
+
+AUDIO
+
+Audio Director: Dale Howard
+Sound Designer: Dale Morris
+Music Composer: Dalehan Donglestein
+Audio Engineer: Honny Dalehan
+Voice Director: Howie Donglestein
+Foley Artist: Dylan Howie
+Enemy Taunt Writer: Dalehan Dale
+Audio Implementation Specialist: Dale Dale
+Boss Music Arranger: Daniel Dale
+Menu Click Sound Specialist: Dylan Hoard
+
+WRITING AND LOCALIZATION
+
+Lead Writer: Dalet Morrie
+Dialogue Writer: Dale Honny
+Card Description Writer: Howie Dylan
+Item Flavor Text Writer: Morrie Howie
+Localization Lead: Dale Dongus
+Translator: Dickquan Gay
+Proofreader: Dylan Dale
+Person Who Double-Checked the Proofreader: Dale Howard
+
+QUALITY ASSURANCE
+
+QA Director: Dale Morris
+QA Lead: Dalehan Donglestein
+Senior QA Tester: Honny Dalehan
+QA Tester: Howie Donglestein
+Compatibility Tester: Dylan Howie
+Balance Tester: Dalehan Dale
+Soak Tester (Left the Game Running Overnight): Dale Dale
+Controller Tester: Daniel Dale
+Tester Who Only Pressed Buttons Randomly: Dylan Hoard
+Tester Who Found the Empty Square Glyphs: Dalet Morrie
+Tester Who Did Not Find the Empty Square Glyphs: Dale Honny
+Bug Triage Manager: Howie Dylan
+Bug Report Reader: Morrie Howie
+Bug Report Apologizer: Dale Dongus
+
+MARKETING, COMMUNITY, AND BUSINESS
+
+Marketing Director: Dickquan Gay
+Community Manager: Dylan Dale
+Social Media Manager: Dale Howard
+Trailer Editor: Dale Morris
+Brand Strategist: Dalehan Donglestein
+Streamer Relations Lead: Honny Dalehan
+Press Kit Coordinator: Howie Donglestein
+Legal Counsel: Dylan Howie
+Accountant: Dalehan Dale
+Office Manager: Dale Dale
+IT Support: Daniel Dale
+Human Resources: Dylan Hoard
+
+EVERYTHING ELSE (THE CREDITS START DRIFTING)
+
+Creative Director’s Director: Dalet Morrie
+Director of the Creative Director’s Director’s Calendar: Dale Honny
+Person Who Scheduled the Meetings About the Meetings: Howie Dylan
+Meeting Snack Coordinator: Morrie Howie
+Head of Coffee Operations: Dale Dongus
+Assistant to the Head of Coffee Operations: Dickquan Gay
+Keeper of the Studio Plant: Dylan Dale
+Plant Morale Officer: Dale Howard
+Chair Adjustment Consultant: Dale Morris
+Whiteboard Marker Procurement Lead: Dalehan Donglestein
+Person Who Said “It’s Fine, Ship It”: Honny Dalehan
+Person Who Said “It Is Not Fine, Do Not Ship It”: Howie Donglestein
+Tiebreaker: Dylan Howie
+Shawarma Sourcing Director: Dalehan Dale
+Shawarma Quality Inspector: Dale Dale
+Shawarma Follower Choreographer: Daniel Dale
+Blob Wrangler: Dylan Hoard
+Blob Emotional Support Lead: Dalet Morrie
+Chief Goo Officer: Dale Honny
+Splat Trajectory Consultant: Howie Dylan
+Motor Shop Interior Feng Shui Advisor: Morrie Howie
+Neon Hum Frequency Specialist: Dale Dongus
+Allan Posture Coach: Dickquan Gay
+Allan’s Agent: Dylan Dale
+Allan’s Agent’s Lawyer: Dale Howard
+Allan’s Agent’s Lawyer’s Assistant: Dale Morris
+Person Who Stared at the Boss Health Bar for Eleven Hours: Dalehan Donglestein
+Wave Anxiety Consultant: Honny Dalehan
+Level-Up Fanfare Hummer: Howie Donglestein
+Official Hole Puncher of the Loot Boxes: Dylan Howie
+Tokens Counter (Manual, Just in Case): Dalehan Dale
+Watts Regeneration Timekeeper: Dale Dale
+Person Who Reminded Us Watts Regenerate in an Offline Game: Daniel Dale
+Amp Pool Lifeguard: Dylan Hoard
+Tile Swap Motivational Speaker: Dale Honny
+Chief of Pausing: Howie Dylan
+Deputy Chief of Unpausing: Morrie Howie
+Death Screen Sympathy Writer: Dale Dongus
+Results Screen Disappointment Analyst: Dickquan Gay
+The Voice in Our Heads Saying “Just One More Feature”: Dylan Dale
+The Voice in Our Heads Saying “Please No More Features”: Dale Howard
+Person Who Renamed the Folder “final_FINAL_v2”: Dale Morris
+Person Who Renamed It “final_FINAL_v3_USE_THIS_ONE”: Dalehan Donglestein
+Person Who Deleted Both by Accident: Honny Dalehan
+Person Who Restored Them from Backup: Howie Donglestein
+Backup Backup Specialist: Dylan Howie
+Backup Backup Backup Specialist: Dalehan Dale
+Synology NAS Spiritual Guide: Dale Dale
+Person Who Whispered Encouragement to the Server Rack: Daniel Dale
+Cable Management Philosopher: Dylan Hoard
+Router Reboot Technician (Night Shift): Dalet Morrie
+Router Reboot Technician (Day Shift): Dale Honny
+Router Reboot Technician’s Union Representative: Howie Dylan
+Union Representative’s Emotional Support Stapler: Morrie Howie
+
+THE DEEP END (NOW IT IS JUST FAMILY)
+
+Lead Programmer’s Mother’s Sourdough Starter Caretaker: Dale Dongus
+Lead Programmer’s Mother’s Neighbor Who Waved Supportively: Dickquan Gay
+Art Director’s Childhood Crayon Supplier: Dylan Dale
+Art Director’s Childhood Crayon Supplier’s Dentist: Dale Howard
+Sound Designer’s Barber: Dale Morris
+Sound Designer’s Barber’s Favorite Radio Station DJ: Dalehan Donglestein
+Composer’s Piano Tuner: Honny Dalehan
+Composer’s Piano Tuner’s Second Cousin: Howie Donglestein
+QA Lead’s Goldfish (Gerald): Dylan Howie
+Gerald’s Previous Owner: Dalehan Dale
+Producer’s Emergency Pizza Delivery Driver: Dale Dale
+Producer’s Emergency Pizza Delivery Driver’s Navigation App Voice: Daniel Dale
+Person Who Held the Door at the Studio Exactly Once: Dylan Hoard
+Man Who Walked Past the Studio Window During a Key Design Meeting: Dalet Morrie
+Pigeon That Sat on the Studio Window During the Same Meeting: Dale Honny
+Pigeon’s Lawyer: Howie Dylan
+Person Who Sold Us the Wrong Cables and Was Very Nice About It: Morrie Howie
+Taxi Driver Who Listened to Our Pitch: Dale Dongus
+Taxi Driver’s Opinion Consultant: Dickquan Gay
+Gas Station Attendant Who Nodded Approvingly at the Concept: Dylan Dale
+Man Who Said “Sounds Cool” at a Barbecue: Dale Howard
+Barbecue Host’s Dog’s Groomer: Dale Morris
+Dog Groomer’s Wi-Fi Provider: Dalehan Donglestein
+Wi-Fi Provider’s Customer Support Representative (Hold Music Selection): Honny Dalehan
+Hold Music Composer’s Landlord: Howie Donglestein
+Landlord’s Houseplant Who Never Got Enough Light: Dylan Howie
+The Audio Engineer’s Uncle: Dalehan Dale
+The Audio Engineer’s Uncle’s Cat: Dale Dale
+The Audio Engineer’s Uncle’s Cat’s Veterinarian: Daniel Dale
+The Audio Engineer’s Uncle’s Cat’s Veterinarian’s Receptionist’s Lunch Order: Dylan Hoard
+The Sandwich in the Lunch Order: Dalet Morrie
+The Wheat That Became the Bread That Held the Sandwich: Dale Honny
+The Farmer Who Grew That Wheat: Howie Dylan
+The Farmer’s Tractor (Emotional Support): Morrie Howie
+The Rain That Watered the Wheat: Dale Dongus
+The Cloud That Made the Rain: Dickquan Gay
+The Sun That Made the Cloud: Dylan Dale
+The Universe That Made the Sun: Dale Howard
+Whoever Was Supposed to Be Credited Here but We Lost the Paperwork: Dale Morris
+The Person Reading These Credits Right Now: Dalehan Donglestein
+
+SPECIAL THANKS
+
+To everyone who played to the end of the credits. You are now an official member of the team and your name is Dale.
+
+No Shawarma were harmed in the making of this game.
+Several were eaten.
+
+AL67X SIMULATOR © dustdevilog. All rights reserved. Allan not responsible for any lost blobs.

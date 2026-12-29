@@ -1,0 +1,28 @@
+{
+  "_readme": "Loot-box costs and rewards use Blobs only. Drops list explicit rarity weights. Duplicate cards convert to Blobs by rarity.",
+  "id": "basic_box",
+  "name": "Basic Loot Box",
+  "art_rarity": "common",
+  "cost": {
+    "currency": "blobs",
+    "amount": 100
+  },
+  "rewards": {
+    "cards": 2,
+    "blobs": 40
+  },
+  "drops": [
+    {
+      "rarity": "common",
+      "weight": 70
+    },
+    {
+      "rarity": "rare",
+      "weight": 25
+    },
+    {
+      "rarity": "epic",
+      "weight": 5
+    }
+  ]
+}

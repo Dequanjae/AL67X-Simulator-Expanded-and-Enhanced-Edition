@@ -1,0 +1,46 @@
+{
+  "_readme": "AGENT-ADDABLE audio map. music: key → stream path. sfx: event key → stream. enemy_taunts maps enemy IDs to their SFX folders; taunts only play while that enemy is visible. transitions_dir = scene-change stingers.",
+  "music": {
+    "hub": "res://assets/audio/music/Menu.ogg",
+    "gameplay": "res://assets/audio/music/Background.ogg",
+    "backrooms": "res://assets/audio/backrooms/Backroom-loop.ogg",
+    "death": "res://assets/audio/music/Death.ogg",
+    "credits": "res://assets/audio/music/Credits.ogg",
+    "shop": ""
+  },
+  "sfx": {
+    "enemy_hit": "res://assets/audio/sfx/generated/enemy_hit.ogg",
+    "enemy_die": "res://assets/audio/sfx/generated/death.mp3",
+    "player_hit": "res://assets/audio/sfx/generated/player_hit.ogg",
+    "blob_hit": "res://assets/audio/sfx/generated/blob_hit.ogg",
+    "eat": "res://assets/audio/sfx/generated/eat.ogg",
+    "ui_tap": "res://assets/audio/sfx/generated/ui_tap.ogg",
+    "ui_confirm": "res://assets/audio/sfx/generated/ui_confirm.ogg",
+    "ui_error": "res://assets/audio/sfx/generated/ui_error.ogg",
+    "level_up": "res://assets/audio/sfx/generated/levelup.ogg",
+    "unlock_sting": "res://assets/audio/sfx/generated/unlock_sting.ogg",
+    "shield_break": "res://assets/audio/sfx/generated/shield_break.ogg",
+    "splash_sting": "res://assets/audio/sfx/generated/splash_sting.ogg"
+  },
+  "enemy_taunts": {
+    "big_tank": "res://assets/sprites/enemies/Big_Member/SFX",
+    "bully_dream": "res://assets/sprites/enemies/Dreamy_Bull/SFX",
+    "dreamy_bull": "res://assets/sprites/enemies/Dreamy_Bull/SFX",
+    "dreamy_bullet": "res://assets/sprites/enemies/Dreamy_Bull/SFX",
+    "love_life_tv": "res://assets/sprites/enemies/LoveandLightTV/SFX",
+    "yes_king": "res://assets/sprites/enemies/yes_king/SFX"
+  },
+  "transitions_dir": "res://assets/audio/sfx/transitions",
+  "transition_max_sec": 6.0,
+  "taunt_interval_sec": [
+    2,
+    4
+  ],
+  "taunt_on_kill_chance": 0.2,
+  "volumes_db": {
+    "music": -8.0,
+    "sfx": -1.0,
+    "taunts": -6.0,
+    "transitions": -9.0
+  }
+}

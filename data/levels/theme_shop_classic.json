@@ -1,0 +1,443 @@
+{
+  "_readme": "AGENT-ADDABLE level theme. Levels cycle through theme files in data/levels/ (sorted by filename); generation params scale with level number in code. To add a theme: drop a new theme_*.json here — no code changes. algorithm is one of: scatter | aisles | rings | clusters | rooms (new algorithms require code — flagged exception). Colors are hex. min_clearance is the guaranteed dodge corridor width in meters — do not set below 2.5. 'order' sets the level rotation position (level 1 = lowest order — keep it the easiest, it's the tutorial hook).",
+  "id": "shop_classic",
+  "name": "The Shop — Classic Floor",
+  "colors": {
+    "floor": "#4a4f57",
+    "floor_alt": "#42464e",
+    "wall": "#6b5a45",
+    "accent": "#c9a86a"
+  },
+  "props": [
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Pallet_01/SRA_Box_Pallet_01.glb",
+      "size": [
+        1.3,
+        1.0,
+        1.3
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 1.0,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Pallet_02/SRA_Box_Pallet_02.glb",
+      "size": [
+        1.3,
+        1.0,
+        1.3
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 1.0,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Pallet_03/SRA_Box_Pallet_03.glb",
+      "size": [
+        1.3,
+        1.1,
+        1.3
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 1.0,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Single_01/SRA_Box_Single_01.glb",
+      "size": [
+        0.573,
+        0.56,
+        0.57
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A8895D",
+      "weight": 1.4,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Stack_01/SRA_Box_Stack_01.glb",
+      "size": [
+        0.42,
+        1.098,
+        0.415
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A8895D",
+      "weight": 1.0,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Stack_02/SRA_Box_Stack_02.glb",
+      "size": [
+        0.928,
+        0.847,
+        0.92
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A8895D",
+      "weight": 1.0,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Box_Stack_03/SRA_Box_Stack_03.glb",
+      "size": [
+        1.097,
+        1.013,
+        1.101
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A8895D",
+      "weight": 0.8,
+      "role": "storage",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Electric-motor0/Electric-motor0.glb",
+      "size": [
+        1.136,
+        0.759,
+        0.619
+      ],
+      "mesh_scale": 1.0,
+      "color": "#7A7D82",
+      "weight": 1.0,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ingot_Single_01/SRA_Metal_Copper_Ingot_Single_01.glb",
+      "size": [
+        0.8,
+        0.35,
+        0.6
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B87333",
+      "weight": 0.7,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ingot_Stack_02/SRA_Metal_Copper_Ingot_Stack_02.glb",
+      "size": [
+        0.9,
+        0.6,
+        0.9
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B87333",
+      "weight": 1.0,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ingot_Stack_03/SRA_Metal_Copper_Ingot_Stack_03.glb",
+      "size": [
+        1.0,
+        0.6,
+        1.0
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B87333",
+      "weight": 1.0,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ingot_Stack_04/SRA_Metal_Copper_Ingot_Stack_04.glb",
+      "size": [
+        1.2,
+        0.6,
+        1.2
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B87333",
+      "weight": 0.7,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ingot_Stack_05/SRA_Metal_Copper_Ingot_Stack_05.glb",
+      "size": [
+        1.2,
+        0.9,
+        1.2
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B87333",
+      "weight": 0.5,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ore_01/SRA_Metal_Copper_Ore_01.glb",
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ],
+      "mesh_scale": 1.0,
+      "color": "#94602F",
+      "weight": 0.9,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Metal_Copper_Ore_02/SRA_Metal_Copper_Ore_02.glb",
+      "size": [
+        0.8,
+        0.7,
+        0.9
+      ],
+      "mesh_scale": 1.0,
+      "color": "#94602F",
+      "weight": 0.9,
+      "role": "winding",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Single_Blue/SRA_Oil_Barrel_Single_Blue.glb",
+      "size": [
+        0.9,
+        1.0,
+        0.9
+      ],
+      "mesh_scale": 1.0,
+      "color": "#557A9A",
+      "weight": 0.45,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Single_Red/SRA_Oil_Barrel_Single_Red.glb",
+      "size": [
+        0.9,
+        1.0,
+        0.9
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A84E42",
+      "weight": 0.45,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Single_Yellow/SRA_Oil_Barrel_Single_Yellow.glb",
+      "size": [
+        0.9,
+        1.0,
+        0.9
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B89536",
+      "weight": 0.45,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Stack_Red/SRA_Oil_Barrel_Stack_Red.glb",
+      "size": [
+        1.4,
+        1.3,
+        1.4
+      ],
+      "mesh_scale": 1.0,
+      "color": "#A84E42",
+      "weight": 0.3,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Stack_Red_Blue/SRA_Oil_Barrel_Stack_Red_Blue.glb",
+      "size": [
+        1.4,
+        1.3,
+        1.4
+      ],
+      "mesh_scale": 1.0,
+      "color": "#667C9A",
+      "weight": 0.3,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Oil_Barrel_Stack_Yellow/SRA_Oil_Barrel_Stack_Yellow.glb",
+      "size": [
+        1.4,
+        1.3,
+        1.4
+      ],
+      "mesh_scale": 1.0,
+      "color": "#B89536",
+      "weight": 0.3,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Pallet_01/SRA_Pallet_01.glb",
+      "size": [
+        1.3,
+        0.3,
+        1.3
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.7,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Single_01/SRA_Wood_Plank_Single_01.glb",
+      "size": [
+        1.9,
+        0.2,
+        0.6
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.2,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Single_02/SRA_Wood_Plank_Single_02.glb",
+      "size": [
+        1.9,
+        0.2,
+        0.6
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.2,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Single_03/SRA_Wood_Plank_Single_03.glb",
+      "size": [
+        1.9,
+        0.2,
+        0.6
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.2,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Stack_01/SRA_Wood_Plank_Stack_01.glb",
+      "size": [
+        1.2,
+        0.3,
+        1.1
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.3,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Stack_02/SRA_Wood_Plank_Stack_02.glb",
+      "size": [
+        1.2,
+        0.5,
+        1.2
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.3,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/Wood_Plank_Stack_03/SRA_Wood_Plank_Stack_03.glb",
+      "size": [
+        1.2,
+        1.0,
+        1.2
+      ],
+      "mesh_scale": 1.0,
+      "color": "#8B7355",
+      "weight": 0.2,
+      "role": "workshop",
+      "placement": "floor"
+    },
+    {
+      "size": [
+        1.189,
+        2.189,
+        3.136
+      ],
+      "mesh_scale": 1.0,
+      "color": "#d7a62a",
+      "weight": 0.25,
+      "shape": "mesh",
+      "mesh": "res://assets/models/floor_props/forklift_01/forklift_01.glb",
+      "placement": "floor",
+      "role": "workshop"
+    }
+  ],
+  "generation": {
+    "algorithm": "scatter",
+    "arena_size": [
+      42,
+      42
+    ],
+    "prop_density": 0.006,
+    "min_clearance": 3.2,
+    "spawn_clear_radius": 4.5
+  },
+  "spawns": {
+    "shawarma_max": 38,
+    "shawarma_respawn_sec": 1.4,
+    "powerup_interval_sec": [
+      18,
+      32
+    ],
+    "lootbox_chance": 0.18
+  },
+  "order": 1,
+  "textures": {
+    "floor": "res://assets/textures/concrete_floor.webp",
+    "wall": "res://assets/textures/concrete_block_wall_1k.webp"
+  }
+}

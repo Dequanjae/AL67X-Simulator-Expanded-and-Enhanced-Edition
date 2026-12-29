@@ -1,0 +1,20 @@
+{
+  "id": "dreamy_bullet",
+  "name": "Dreamy Bullet",
+  "sprite": "res://assets/sprites/enemies/Dreamy_Bull/dreamy_bull02.webp",
+  "hp": 10,
+  "speed": 3.9,
+  "damage": 6,
+  "radius": 0.45,
+  "xp": 1,
+  "weight": 7,
+  "min_level": 2,
+  "size_m": 1.1,
+  "phases": false,
+  "behavior": {
+    "type": "ranged",
+    "interval": 2.8,
+    "range": 10.0,
+    "projectile_speed": 5.5
+  }
+}

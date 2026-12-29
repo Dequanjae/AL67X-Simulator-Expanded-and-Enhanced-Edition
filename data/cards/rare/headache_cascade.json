@@ -1,0 +1,12 @@
+{
+  "id": "headache_cascade",
+  "name": "Headache Cascade",
+  "description": "Killing a stunned enemy sends its remaining stun duration to the three nearest enemies within 6 meters.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "stun_spread_enable",
+    "value": 1
+  }
+}

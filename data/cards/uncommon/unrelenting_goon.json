@@ -1,0 +1,9 @@
+{
+  "id": "unrelenting_goon",
+  "name": "Unrelenting Goon",
+  "description": "Emits a massive goon blast in 360 direction, Stunning enemies for a brief second.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {"type": "goon_blast_add", "value": 1},
+  "upgrades": ["goon_range", "delay"]
+}

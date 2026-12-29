@@ -1,0 +1,12 @@
+{
+  "id": "all_night_kitchen",
+  "name": "All-Night Kitchen",
+  "description": "Shawarmas respawn 100% faster.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "shawarma_spawn_rate_mult",
+    "value": 2.0
+  }
+}

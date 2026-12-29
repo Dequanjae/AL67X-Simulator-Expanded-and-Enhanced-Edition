@@ -1,0 +1,42 @@
+{
+  "_readme": "Run pacing tunables. Spawn batches increase with elapsed time and level: batch = min(batch_max, 1 + (level-1)/batch_per_levels + t/batch_time_sec). Later runs scale both pressure and visible enemy count.",
+  "survival_timer": {
+    "base_seconds": 60,
+    "growth_rate": 0.2,
+    "growth_decay": 0.93,
+    "cap_seconds": 480
+  },
+  "enemy_spawn": {
+    "base_interval_sec": 2.0,
+    "min_interval_sec": 0.28,
+    "level_factor": 0.11,
+    "time_factor": 0.016,
+    "level1_interval_mult": 1.7,
+    "batch_per_levels": 1.8,
+    "batch_time_sec": 38.0,
+    "batch_max": 10
+  },
+  "run_rewards": {
+    "target_blobs_per_match": 200,
+    "victory_loot_box": "basic_box"
+  },
+  "player_xp": {
+    "base_kills_to_level": 6,
+    "kills_growth_per_level": 1.25,
+    "blob_xp_value": 0.6
+  },
+  "player_base": {
+    "max_hearts": 3,
+    "damage": 10,
+    "fire_interval_sec": 0.9,
+    "attack_range": 12,
+    "projectile_speed": 14,
+    "projectile_count": 1,
+    "move_speed": 4.4,
+    "move_acceleration": 75.0,
+    "ground_friction": 5.2
+  },
+  "boss": {
+    "scale": 2.4
+  }
+}

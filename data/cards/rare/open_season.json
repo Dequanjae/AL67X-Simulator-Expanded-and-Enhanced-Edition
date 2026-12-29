@@ -1,0 +1,12 @@
+{
+  "id": "open_season",
+  "name": "Open Season",
+  "description": "Allan deals 50% increased damage to stunned or frozen targets.",
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "upgrades": [],
+  "effect": {
+    "type": "stunned_damage_mult",
+    "value": 1.5
+  }
+}

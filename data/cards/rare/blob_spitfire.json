@@ -1,0 +1,17 @@
+{
+  "id": "blob_spitfire",
+  "name": "Blob Spitfire",
+  "description": "Every Shawarma Blob Floater following Allan gains a small chance to spit a small pungent projectile at nearby foes.",
+  "base": false,
+  "weight": 1.0,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "blob_spit_chance_add",
+    "value": 0.1
+  },
+  "upgrades": [
+    "blob_spit_proc",
+    "blob_spit_range",
+    "blob_spit_speed"
+  ]
+}

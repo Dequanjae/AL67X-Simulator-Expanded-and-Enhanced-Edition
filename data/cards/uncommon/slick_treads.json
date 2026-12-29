@@ -1,0 +1,12 @@
+{
+  "id": "slick_treads",
+  "name": "Slick Treads",
+  "description": "Move 30% faster across enemy goo splats and Swag Trail. This counts toward Running Hot.",
+  "weight": 0.8,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "slick_speed_add",
+    "value": 0.3
+  },
+  "additional_effects": []
+}

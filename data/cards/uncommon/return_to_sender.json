@@ -1,0 +1,11 @@
+{
+  "id": "return_to_sender",
+  "name": "Return to Sender",
+  "description": "Your primary rounds turn around after a short flight and chase Allan. They can hit enemies again on the return trip.",
+  "weight": 0.8,
+  "icon": "UI/Cards/bearing_barrier.webp",
+  "effect": {
+    "type": "return_shots_enable",
+    "value": 1
+  }
+}
