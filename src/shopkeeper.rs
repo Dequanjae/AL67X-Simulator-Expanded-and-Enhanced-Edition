@@ -1,6 +1,6 @@
 use super::*;
 
-const PORTRAIT: &str = "sprites/NPC/ShopKeeper/full-Man.png";
+const PORTRAIT: &str = "sprites/NPC/ShopKeeper/full-Man.webp";
 const MOTOR: &str = "models/floor_props/Electric-motor0/Electric-motor0.glb#Scene0";
 const SCRIPT: &str = include_str!("../assets/sprites/NPC/ShopKeeper/Voice Lines/DAY1.txt");
 const STAND_TIME: f32 = 4.0;

@@ -253,7 +253,7 @@ pub(super) fn window(
         _ => ("parts", Vec2::new(1.55, 0.35)),
     };
     let sign = a.add(StandardMaterial {
-        base_color_texture: Some(a.load(format!("UI/ShopSigns/{label}.png"))),
+        base_color_texture: Some(a.load(format!("UI/ShopSigns/{label}.webp"))),
         unlit: true,
         ..default()
     });

@@ -255,7 +255,7 @@ pub(crate) fn sync_world_sprite_meshes(
                     (
                         meshes.add(Mesh::from(Rectangle::new(1., 1.))),
                         materials.add(StandardMaterial {
-                            base_color_texture: Some(assets.load("UI/pickup-halo.png")),
+                            base_color_texture: Some(assets.load("UI/pickup-halo.webp")),
                             base_color: Color::srgba(1., 1., 1., 0.15),
                             unlit: true,
                             alpha_mode: AlphaMode::Blend,

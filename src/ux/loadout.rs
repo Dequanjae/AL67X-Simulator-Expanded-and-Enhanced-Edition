@@ -328,7 +328,7 @@ pub(super) fn spawn_deck(c: &mut Commands, a: &AssetServer, save: &Save, deck: &
         .id();
     c.entity(body).add_child(hero);
     c.entity(hero).with_child((
-        ImageNode::new(a.load("UI/Hub/ground-shadow.png")),
+        ImageNode::new(a.load("UI/Hub/ground-shadow.webp")),
         Node {
             position_type: PositionType::Absolute,
             bottom: Val::Px(18.),

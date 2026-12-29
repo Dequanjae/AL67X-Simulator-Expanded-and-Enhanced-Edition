@@ -1031,7 +1031,7 @@ pub(super) fn spawn_credits(
         .into_iter()
         .flatten()
         .flatten()
-        .filter(|entry| entry.path().extension().is_some_and(|ext| ext == "png"))
+        .filter(|entry| entry.path().extension().is_some_and(|ext| ext == "webp"))
         .filter_map(|entry| {
             entry
                 .path()
@@ -1244,7 +1244,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
     s.persist();
     let plate = ImageNode {
         image_mode: bevy::ui::widget::NodeImageMode::Stretch,
-        ..ImageNode::new(a.load("UI/Hub/plate.png"))
+        ..ImageNode::new(a.load("UI/Hub/plate.webp"))
     };
     let root = c
         .spawn((
@@ -1265,7 +1265,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
                 tile_y: true,
                 stretch_value: 1.,
             },
-            ..ImageNode::new(a.load("UI/Hub/blob-pattern.png"))
+            ..ImageNode::new(a.load("UI/Hub/blob-pattern.webp"))
         },
         Node {
             position_type: PositionType::Absolute,
@@ -1288,7 +1288,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
         .id();
     c.entity(root).add_child(stage);
     c.entity(stage).with_child((
-        ImageNode::new(a.load("UI/Hub/ground-shadow.png")),
+        ImageNode::new(a.load("UI/Hub/ground-shadow.webp")),
         Node {
             position_type: PositionType::Absolute,
             bottom: Val::Px(-8.),
@@ -1445,7 +1445,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
             1,
             rail,
             "Shop",
-            Some("UI/Hub/ShopSpriteSheet.png"),
+            Some("UI/Hub/ShopSpriteSheet.webp"),
             Action::OpenHousing,
             93.,
             62.,
@@ -1480,7 +1480,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
             node.right = Val::Px(32.);
             node.bottom = Val::Px(24.);
             ImageNode {
-                image: a.load("UI/Hub/play.png"),
+                image: a.load("UI/Hub/play.webp"),
                 ..plate.clone()
             }
         } else {
@@ -1606,7 +1606,7 @@ fn rarity_style(rarity: &str) -> (&'static str, Color) {
 
 fn card_frame(a: &AssetServer, rarity: &str) -> ImageNode {
     let (frame, _) = rarity_style(rarity);
-    ImageNode::new(a.load(format!("UI/Cards/Rpg/{frame}.png")))
+    ImageNode::new(a.load(format!("UI/Cards/Rpg/{frame}.webp")))
 }
 
 fn card_face(
