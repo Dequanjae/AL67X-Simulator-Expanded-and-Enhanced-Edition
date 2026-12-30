@@ -4,8 +4,6 @@
 
 <br>
 
-<img src="fastlane/metadata/android/en-US/images/icon.png" alt="AL67X Simulator icon" width="160">
-
 # AL67X Simulator - Expanded and Enhanced Edition
 
 A top-down arena survival game built with [Bevy](https://bevyengine.org/) (Rust)
