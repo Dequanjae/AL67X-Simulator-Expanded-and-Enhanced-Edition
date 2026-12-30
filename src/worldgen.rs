@@ -193,10 +193,18 @@ pub struct LayoutResult {
     pub walkable_points: Vec<(f64, f64, f64)>,
     pub floor_tiles: Vec<(f64, f64)>,
     pub floor_roles: HashMap<(i32, i32), RoomType>,
-    pub wall_tiles: Vec<(f64, f64)>,
+#[cfg_attr(
+    not(test),
+    expect(dead_code, reason = "retained for dungeon-generation diagnostics and tests")
+)]
+pub wall_tiles: Vec<(f64, f64)>,
     pub reachable_ratio: f64,
     pub player_spawn: (f64, f64, f64),
-    pub enemy_spawns: Vec<(f64, f64)>,
+#[cfg_attr(
+    not(test),
+    expect(dead_code, reason = "generated spawn hints retained for layout tests and tooling")
+)]
+pub enemy_spawns: Vec<(f64, f64)>,
     pub attempts: i32,
 }
 

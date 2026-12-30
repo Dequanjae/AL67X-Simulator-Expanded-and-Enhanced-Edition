@@ -1,5 +1,3 @@
-use bevy::prelude::*;
-use bevy_hanabi::prelude::*;
 use rand::{Rng, SeedableRng, rngs::StdRng, seq::SliceRandom};
 
 use super::*;

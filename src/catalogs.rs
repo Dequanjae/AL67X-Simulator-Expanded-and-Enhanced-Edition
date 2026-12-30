@@ -1,7 +1,7 @@
 use bevy::{log::warn, prelude::Resource};
 use std::{
     fs,
-    path::{Path, PathBuf},
+    path::Path,
 };
 
 #[derive(Resource, Default)]

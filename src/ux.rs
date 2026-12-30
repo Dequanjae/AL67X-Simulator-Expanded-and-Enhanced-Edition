@@ -212,21 +212,6 @@ pub(super) fn active_effects_label(game: &Game) -> String {
     }
 }
 
-pub(super) fn enter_title(mut c: Commands, server: Res<AssetServer>, save: Res<Save>) {
-    let background = server.load("UI/Elements/Start Screen.webp");
-    let music = server.load("audio/music/Menu.ogg");
-    spawn_title(&mut c, &server, background);
-    c.spawn((
-        AudioPlayer::new(music),
-        PlaybackSettings::LOOP.with_volume(Volume::Linear(setting_float(
-            &save,
-            "music_volume",
-            1.,
-        ))),
-        MusicTrack("hub"),
-    ));
-}
-
 #[derive(Component, Clone, Copy)]
 pub(super) enum RunHud {
     Vitals,
@@ -432,6 +417,7 @@ pub(super) struct CreditsScroller {
 }
 #[derive(Component, Clone, Copy)]
 pub(super) enum Action {
+    #[expect(dead_code, reason = "legacy title action retained until title flow is re-enabled")]
     EnterHub,
     Play,
     Continue,
@@ -503,9 +489,9 @@ pub(super) fn init_button_art(
         return;
     }
     let normal = assets
-        .load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g209.png");
+        .load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g209.webp");
     let selected = assets
-        .load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g210.png");
+        .load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g210.webp");
     for entity in &buttons {
         commands.entity(entity).insert((
             ImageNode::new(normal.clone()),
@@ -980,6 +966,7 @@ pub(super) fn spawn_settings(c: &mut Commands, _a: &AssetServer, save: &Save) {
     deck_button(c, footer, "CREDITS", Action::OpenCredits, 138., 48., 17.);
     deck_button(c, footer, "CLOSE", Action::CloseSettings, 138., 48., 17.);
 }
+#[expect(dead_code, reason = "retained as the dormant title-screen entry point")]
 pub(super) fn spawn_title(c: &mut Commands, a: &AssetServer, background: Handle<Image>) {
     let root = c
         .spawn((
@@ -1433,7 +1420,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
             header,
             "Settings",
             Some(
-                "UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g188.png",
+                "UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g188.webp",
             ),
             Action::OpenSettings,
             52.,
@@ -1457,7 +1444,7 @@ pub(super) fn spawn_hub(c: &mut Commands, a: &AssetServer, s: &mut Save) {
             rail,
             "Loadout",
             Some(
-                "UI/Vector/UI_Autumn_By_VerzatileDev/UI_Autumn_Individual_by_VerzatileDev/UI_Autmn_g35.png",
+                "UI/Vector/UI_Autumn_By_VerzatileDev/UI_Autumn_Individual_by_VerzatileDev/UI_Autmn_g35.webp",
             ),
             Action::OpenDeck,
             93.,
@@ -1647,7 +1634,7 @@ fn card_face(
     };
     c.entity(root).with_child((
         ImageNode::new(a.load(format!(
-            "UI/Vector/ArenaHeroCards_v1.0/PNG/500x700/icons/icon_{icon}.png"
+            "UI/Vector/ArenaHeroCards_v1.0/PNG/500x700/icons/icon_{icon}.webp"
         ))),
         Node {
             position_type: PositionType::Absolute,
@@ -2046,7 +2033,7 @@ pub(super) fn run_hud(commands: &mut Commands, assets: &AssetServer, game: &Game
         .entity(bank)
         .insert((RunHud::RunData, bevy::ui::widget::TextShadow::default()));
     let pause = commands.spawn((Button, HudPause, ButtonAction(Action::RunPause), Name::new("Pause"),
-        ImageNode::new(assets.load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g192.png")), Node {
+        ImageNode::new(assets.load("UI/Vector/UI_Aurora_By_Verzatiledev/Individual/UI_Mobile_InterfaceButtons_g192.webp")), Node {
         width: Val::Px(44.), height: Val::Px(44.), flex_shrink: 0., justify_content: JustifyContent::Center,
         align_items: AlignItems::Center, column_gap: Val::Px(5.), ..default()
     })).id();
@@ -2224,7 +2211,6 @@ pub(super) fn click(
         }
         let b = ButtonAction(action);
         let sound = match b.0 {
-            Action::EnterHub => "ui_enter",
             Action::Resume
             | Action::BackHub
             | Action::CloseSettings
@@ -3343,7 +3329,7 @@ pub(super) fn spawn_loot_cinematic(c: &mut Commands, a: &AssetServer, boxes: Loo
             for angle in [-0.20_f32, 0.20].into_iter().take(pages.saturating_sub(1)) {
                 c.entity(pile).with_child((
                     ImageNode::new(
-                        a.load("UI/Vector/ArenaHeroCards_v1.0/PNG/500x700/backs/back_white.png"),
+                        a.load("UI/Vector/ArenaHeroCards_v1.0/PNG/500x700/backs/back_white.webp"),
                     ),
                     Node {
                         position_type: PositionType::Absolute,

@@ -1,0 +1,10 @@
+AL67X Simulator is a top-down arena survival game. Fight enemy waves, face boss encounters, and adapt your run with collectible upgrades and card choices. Between runs, visit the hub to manage your loadout and spend earned currency. Explore themed arenas, complete objectives, and see how long you can hold the floor.
+
+Features:
+• Top-down combat with keyboard, controller, and touch input paths
+• Enemy waves, boss fights, and objective-driven runs
+• Cards, upgrades, pickups, and a persistent loadout
+• A hub with progression and shop interactions
+• Procedurally arranged arena layouts
+
+Android packaging, supported devices, and release details are not confirmed for this source checkout.

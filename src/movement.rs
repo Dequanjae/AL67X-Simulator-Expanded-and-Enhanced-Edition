@@ -1679,6 +1679,7 @@ pub(super) fn ground_velocity_step(
     velocity
 }
 
+#[cfg(test)]
 pub(super) fn step_toward_axiswise(position: Vec2, target: Vec2, speed: f32, dt: f32) -> Vec2 {
     let step = if speed.is_finite() && dt.is_finite() {
         (speed.max(0.0) * dt.max(0.0)).max(0.0)
